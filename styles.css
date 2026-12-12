@@ -163,7 +163,7 @@ h3 { font: 650 21px/1.3 var(--sans); letter-spacing: -0.01em; margin: 0; color: 
 .reveal.in { opacity: 1; transform: none; }
 
 /* Products */
-.products { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.products { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .product, .project {
   position: relative;
   background: linear-gradient(180deg, rgba(255,255,255,.025), rgba(255,255,255,.01));
