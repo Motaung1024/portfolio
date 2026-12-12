@@ -1,243 +1,218 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Joshua Motaung · Software engineer</title>
-  <meta name="description" content="Joshua Motaung, software engineer. I build Morabaraba, LGCSE Revision for students in Lesotho, and Flow, AI agents that apply to jobs." />
-  <meta name="theme-color" content="#0c0c0e" />
-  <meta property="og:title" content="Joshua Motaung · Software engineer" />
-  <meta property="og:description" content="I build and run products people use, including Morabaraba, LGCSE Revision and Flow." />
-  <meta property="og:url" content="https://joshuamotaung.dev" />
-  <meta property="og:type" content="website" />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="Joshua Motaung builds and runs software, from real-time multiplayer games to offline exam prep and AI agents.">
+  <meta property="og:title" content="Joshua Motaung — Software engineer">
+  <meta property="og:description" content="Selected work by Joshua Motaung, including Morabaraba, LGCSE Revision and Flow.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://joshuamotaung.dev/">
+  <meta property="og:image" content="https://joshuamotaung.dev/assets/hero-avatar.webp">
+  <title>Joshua Motaung — Software engineer</title>
+  <link rel="icon" href="./assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./main.js" defer></script>
+  <script src="./hero.mjs" type="module"></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav">
-    <a class="brand" href="#top" aria-label="Joshua Motaung, home"><span class="prompt">$</span> joshua<span class="dim">.dev</span></a>
-    <nav aria-label="Sections">
-      <a href="#products">Products</a>
-      <a href="#numbers">Numbers</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact" class="nav-cta">Contact</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Joshua Motaung home">
+        <span class="brand-mark" aria-hidden="true">jm<span>.</span></span>
+        <span class="brand-name">Joshua Motaung</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#impact">Impact</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="search-button" id="open-search" type="button" aria-haspopup="dialog" hidden>
+        <span class="search-icon" aria-hidden="true"></span>
+        <span class="search-label">Quick find</span>
+        <kbd aria-hidden="true"><span id="shortcut-key">Ctrl</span> K</kbd>
+        <span class="sr-only">projects</span>
+      </button>
+    </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
-    <section class="hero" id="top">
+    <section class="hero wrap" aria-labelledby="intro-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Software engineer · United States</p>
-        <h1>Joshua Motaung</h1>
-        <p class="lede">I design, build and run real products for real users, from the game engine to the database to the deploy.</p>
+        <p class="eyebrow"><span class="presence" aria-hidden="true"></span> Software engineer</p>
+        <h1 id="intro-title">I build software <em>people use.</em></h1>
+        <p class="hero-description">I’m Joshua Motaung. I build and run web products, from real-time multiplayer games to offline exam prep and AI agents.</p>
+        <div class="hero-metrics" aria-label="Project impact" role="group">
+          <a href="#morabaraba-impact"><strong>255,000+</strong><span>Morabaraba matches</span></a>
+          <a href="#lgcse-impact"><strong>236</strong><span>LGCSE student accounts</span></a>
+        </div>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://morabaraba.dev" target="_blank" rel="noopener">Play Morabaraba</a>
-          <a class="btn btn-accent" href="https://flow.autonlabs.co" target="_blank" rel="noopener">Try Flow</a>
-          <a class="btn" href="mailto:hello@joshuamotaung.dev">hello@joshuamotaung.dev</a>
-        </div>
-
-        <div class="terminal" role="img" aria-label="Terminal: whoami prints Joshua Motaung, software engineer, CS plus ML/AI. ls ./building prints morabaraba.dev, flow and lgcse.com. morabaraba --stats prints 7,600+ players, 255k+ matches, 6.6M moves.">
-          <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>~/joshua-motaung</span></div>
-          <div class="term-body" aria-hidden="true">
-            <p class="line" style="--d:.2s; --w:7ch"><span class="ps">$</span> <span class="cmd">whoami</span></p>
-            <p class="out" style="--d:.9s">Joshua Motaung <span class="dim">· software engineer · CS + ML/AI</span></p>
-            <p class="line" style="--d:1.4s; --w:14ch"><span class="ps">$</span> <span class="cmd">ls ./building</span></p>
-            <p class="out" style="--d:2.2s">morabaraba.dev <span class="dim">·</span> flow <span class="dim">·</span> lgcse.com</p>
-            <p class="line" style="--d:2.7s; --w:19ch"><span class="ps">$</span> <span class="cmd">morabaraba --stats</span></p>
-            <p class="out" style="--d:3.6s">7,600+ <span class="dim">players ·</span> 255k+ <span class="dim">matches ·</span> 6.6M <span class="dim">moves</span></p>
-            <p class="line cursor-line" style="--d:4.1s"><span class="ps">$</span> <span class="cursor"></span></p>
-          </div>
+          <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="mailto:hello@joshuamotaung.dev">Get in touch <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-
-      <figure class="board-wrap" aria-label="A Morabaraba board where red completes a mill along the top row">
-        <svg class="board" viewBox="0 0 700 700" aria-hidden="true">
-          <rect class="surface" width="700" height="700" rx="20" />
-          <g class="lines">
-            <rect x="50" y="50" width="600" height="600" />
-            <rect x="160" y="160" width="380" height="380" />
-            <rect x="260" y="260" width="180" height="180" />
-            <path d="M350 50V650M50 350H650M50 50L160 160M650 50L540 160M650 650L540 540M50 650L160 540" />
-          </g>
-          <g class="dots"><circle cx="50" cy="50" r="9"/><circle cx="350" cy="50" r="9"/><circle cx="650" cy="50" r="9"/><circle cx="650" cy="350" r="9"/><circle cx="650" cy="650" r="9"/><circle cx="350" cy="650" r="9"/><circle cx="50" cy="650" r="9"/><circle cx="50" cy="350" r="9"/><circle cx="160" cy="160" r="9"/><circle cx="350" cy="160" r="9"/><circle cx="540" cy="160" r="9"/><circle cx="540" cy="350" r="9"/><circle cx="540" cy="540" r="9"/><circle cx="350" cy="540" r="9"/><circle cx="160" cy="540" r="9"/><circle cx="160" cy="350" r="9"/><circle cx="260" cy="260" r="9"/><circle cx="350" cy="260" r="9"/><circle cx="440" cy="260" r="9"/><circle cx="440" cy="350" r="9"/><circle cx="440" cy="440" r="9"/><circle cx="350" cy="440" r="9"/><circle cx="260" cy="440" r="9"/><circle cx="260" cy="350" r="9"/><circle cx="350" cy="350" r="9"/></g>
-          <g class="mill"><circle class="mill-ring" cx="50" cy="50" r="44"/><circle class="mill-ring" cx="350" cy="50" r="44"/><circle class="mill-ring" cx="650" cy="50" r="44"/></g>
-          <g class="pieces">
-            <circle class="p r" style="--d:0.6s" cx="50" cy="50" r="30"/>
-            <circle class="p b" style="--d:1.2s" cx="540" cy="350" r="30"/>
-            <circle class="p r" style="--d:1.8s" cx="650" cy="50" r="30"/>
-            <circle class="p b" style="--d:2.4s" cx="350" cy="540" r="30"/>
-            <circle class="p r" style="--d:3.0s" cx="260" cy="440" r="30"/>
-            <circle class="p b" style="--d:3.6s" cx="350" cy="260" r="30"/>
-            <circle class="p r" style="--d:4.2s" cx="350" cy="50" r="30"/>
-          </g>
-        </svg>
-        <figcaption>mill formed · <a href="https://morabaraba.dev" target="_blank" rel="noopener">morabaraba.dev</a></figcaption>
-      </figure>
+      <div class="hero-image" id="hero-avatar" data-eye-line="0.374" aria-hidden="true">
+        <div class="avatar-portrait">
+          <img src="./assets/hero-avatar.webp" alt="" fetchpriority="high" draggable="false" width="1254" height="1254">
+          <span class="avatar-eye avatar-eye-left"><span class="avatar-iris"></span></span>
+          <span class="avatar-eye avatar-eye-right"><span class="avatar-iris"></span></span>
+        </div>
+      </div>
     </section>
 
-    <!-- Products -->
-    <section class="section" id="products">
-      <header class="section-head">
-        <p class="kicker">01 · Shipped</p>
-        <h2>Real products, real users</h2>
-      </header>
-      <div class="products">
-        <article class="product">
-          <div class="product-top">
+    <section class="work wrap" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Selected work</h2>
+        <span class="section-aside">Live products</span>
+      </div>
+
+      <div class="featured-grid">
+        <article class="project featured" id="morabaraba" tabindex="-1" data-search="game games real-time multiplayer artificial intelligence bot matchmaking tactics postgres">
+          <div class="project-image game-image" aria-hidden="true">
+            <div class="game-board"><img src="./assets/morabaraba-board.svg" width="700" height="700" alt=""></div>
+          </div>
+          <div class="project-content">
+            <p class="category">Multiplayer game</p>
             <h3>Morabaraba</h3>
-            <span class="badge badge-live">Live</span>
+            <p class="project-summary">A traditional Southern African strategy game with live matchmaking, tournaments, and a computer opponent.</p>
+            <p class="metrics">7,600+ players <span>·</span> 48 tournaments <small>November 2026</small></p>
+            <details class="project-details">
+              <summary>Engineering details</summary>
+              <p>I own the game engine, Postgres backend, and production deployments. The computer opponent searches in a Web Worker so it can think without blocking the interface.</p>
+            </details>
+            <div class="project-links"><a href="https://morabaraba.dev" target="_blank" rel="noopener">Play Morabaraba <span aria-hidden="true">↗</span></a></div>
           </div>
-          <p>The Southern African strategy game, built solo and run online. Play the computer, a friend, or real people, with leaderboards and tournaments.</p>
-          <p class="product-proof">7,600+ players · 255k+ matches · 48 tournaments</p>
-          <a class="arrow-link" href="https://morabaraba.dev" target="_blank" rel="noopener">morabaraba.dev</a>
         </article>
-        <article class="product">
-          <div class="product-top">
+
+        <article class="project featured" id="lgcse" tabindex="-1" data-search="education learning exams exam prep lesotho offline service worker cache mathematics grading correct questions marks syllabus school study adoption">
+          <div class="project-image study-image">
+            <img class="study-notes" src="./assets/lgcse-notes.png" alt="LGCSE Revision Maths notes showing an interactive bearings diagram" width="856" height="1764" loading="lazy">
+            <img class="study-mock" src="./assets/lgcse-mock.jpg" alt="A demo timed Maths mock showing checkable answers and the score" width="824" height="1612" loading="lazy">
+          </div>
+          <div class="project-content">
+            <p class="category">Education · Offline-first</p>
             <h3>LGCSE Revision</h3>
-            <span class="badge badge-live">Live</span>
+            <p class="project-summary">Exam prep for secondary school students in Lesotho, with adapted papers, timed mocks, and practice that syncs after reconnecting.</p>
+            <p class="metrics">557 verified completions <span>·</span> 73 schools <small>December 11, 2026</small></p>
+            <details class="project-details">
+              <summary>Engineering details</summary>
+              <p>A service worker caches questions and diagrams. A local outbox queues offline answers, and the server checks submissions and awards credit once per student and question.</p>
+            </details>
+            <div class="project-links"><a href="https://lgcse.com" target="_blank" rel="noopener">Visit LGCSE Revision <span aria-hidden="true">↗</span></a></div>
           </div>
-          <p>An exam revision platform for secondary school students in Lesotho, with adapted past papers, worked solutions, and timed mocks.</p>
-          <p class="product-proof">236 student accounts · 557 verified question completions</p>
-          <a class="arrow-link" href="https://lgcse.com" target="_blank" rel="noopener">lgcse.com</a>
         </article>
-        <article class="product">
-          <div class="product-top">
-            <h3>Flow <span class="dim">by Autonlabs</span></h3>
-            <span class="badge badge-live">Live</span>
+
+        <article class="project featured" id="flow" tabindex="-1" data-search="ai agents agentic workflow jobs career applications automation autonomous ios autonlabs">
+          <div class="project-image flow-image">
+            <img src="./assets/flow-logo.png" alt="Flow’s pixel-art sloth at a laptop" width="1024" height="1024" loading="lazy">
           </div>
-          <p>An AI job-hunting service. Its agents find jobs that fit you and apply to them for you, through companies' own hiring systems.</p>
-          <p class="product-proof">Web + iOS App Store · AI agents · real hiring systems</p>
-          <p class="product-links">
-            <a class="arrow-link" href="https://flow.autonlabs.co" target="_blank" rel="noopener">flow.autonlabs.co</a>
-            <a class="arrow-link" href="https://apps.apple.com/app/flow-io/id6787564220" target="_blank" rel="noopener">App Store</a>
-          </p>
+          <div class="project-content">
+            <p class="category">AI agents</p>
+            <h3>Flow</h3>
+            <p class="project-summary">An Autonlabs product that finds suitable roles and helps job seekers apply through employers’ hiring systems.</p>
+            <p class="metrics">Web and iOS</p>
+            <div class="project-links">
+              <a href="https://flow.autonlabs.co" target="_blank" rel="noopener">Try Flow <span aria-hidden="true">↗</span></a>
+              <a href="https://apps.apple.com/app/flow-io/id6787564220" target="_blank" rel="noopener">App Store <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="other-heading"><h3>More projects</h3></div>
+      <div class="other-grid">
+        <article class="project compact" id="versiontrail" tabindex="-1" data-search="ai coding diffs prompts checkpoints history tooling developer tools fastify typescript">
+          <p class="category">Developer tools</p>
+          <h3>Versiontrail</h3>
+          <p class="project-summary">A timeline of prompts, code changes, and tests that makes AI-assisted work easier to inspect and restore.</p>
+          <div class="project-links"><a href="https://github.com/Motaung1024/versiontrail" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project compact" id="crossbuy" tabindex="-1" data-search="logistics ecommerce python fastapi delivery parcels shipping lesotho south africa">
+          <p class="category">Cross-border commerce</p>
+          <h3>CrossBuy</h3>
+          <p class="project-summary">Parcel forwarding from South African retailers to Lesotho, with exchange rates, duties, and delivery calculated up front.</p>
+          <div class="project-links"><a href="https://github.com/Motaung1024/crossbuy" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></div>
         </article>
       </div>
     </section>
 
-    <!-- Numbers -->
-    <section class="section" id="numbers">
-      <header class="section-head">
-        <p class="kicker">02 · Impact</p>
-        <h2>Morabaraba in numbers</h2>
-        <p class="section-note">Launched August 2026. Figures as of November 2026, from the live database.</p>
-      </header>
-      <dl class="stats">
-        <div class="stat"><dt>player accounts</dt><dd data-count="7600" data-suffix="+">7,600+</dd></div>
-        <div class="stat"><dt>matches played</dt><dd data-count="255000" data-suffix="+">255,000+</dd></div>
-        <div class="stat"><dt>online games between real people</dt><dd data-count="146000" data-suffix="+">146,000+</dd></div>
-        <div class="stat"><dt>moves played online</dt><dd data-count="6.6" data-decimals="1" data-suffix="M">6.6M</dd></div>
-        <div class="stat"><dt>hours of online play</dt><dd data-count="9000" data-suffix="+">9,000+</dd></div>
-        <div class="stat"><dt>online matches on the busiest day</dt><dd data-count="3249">3,249</dd></div>
-      </dl>
-    </section>
-
-    <!-- Projects -->
-    <section class="section" id="projects">
-      <header class="section-head">
-        <p class="kicker">03 · Work</p>
-        <h2>Projects</h2>
-      </header>
-
-      <article class="project project-feature">
-        <div class="project-head">
-          <h3>Morabaraba</h3>
-          <a class="arrow-link" href="https://morabaraba.dev" target="_blank" rel="noopener">morabaraba.dev</a>
-        </div>
-        <p>A full digital version of the traditional Southern African board game, played against the computer, a friend on the same phone, or real people online. I own all of it: product, game engine, backend, infrastructure and data.</p>
-        <ul class="points">
-          <li><b>Computer opponent</b> that searches ahead in a Web Worker and keeps thinking on the player's time. It learns openings from real games, and I tune it with self-play and A/B tests.</li>
-          <li><b>Live online play</b> with matchmaking, a move clock, and results that both players' devices must agree on before they count.</li>
-          <li><b>Accounts, leaderboards, friends and tournaments</b>, with no sign-up wall: a name and a PIN.</li>
-          <li><b>Installable web app</b> that works on phones as a home-screen app.</li>
-        </ul>
-        <p class="tags"><span>TypeScript</span><span>React</span><span>Vite</span><span>Supabase</span><span>PostgreSQL</span><span>Vercel</span><span>Python</span></p>
-      </article>
-
-      <article class="project project-feature">
-        <div class="project-head">
-          <h3>LGCSE Revision</h3>
-          <a class="arrow-link" href="https://lgcse.com" target="_blank" rel="noopener">lgcse.com</a>
-        </div>
-        <p>I built a revision platform for Basotho learners to practise with questions aligned to their syllabus and track their progress. On <time datetime="2026-12-11">December 11, 2026</time>, the platform had 236 registered accounts and 557 verified question completions. Learner profiles listed 73 schools.</p>
-        <ul class="points">
-          <li><b>Timed mock exams</b> draw questions from the bank using each paper’s structure and syllabus coverage.</li>
-          <li><b>Offline practice</b> caches questions and diagrams on the device, then syncs answers when learners reconnect.</li>
-          <li><b>Server-verified progress</b> awards credit once per learner and question, so practice across devices counts towards the same progress totals.</li>
-          <li><b>College admissions checker</b> compares predicted or actual grades with published programme requirements and offers a downloadable report.</li>
-        </ul>
-        <p class="tags"><span>TypeScript</span><span>Preact</span><span>Vite</span><span>Service Worker</span><span>Supabase</span><span>PostgreSQL</span><span>Vercel</span></p>
-      </article>
-
-      <div class="project-grid">
-        <article class="project">
-          <div class="project-head">
-            <h3>Versiontrail</h3>
-            <a class="arrow-link" href="https://github.com/Motaung1024/versiontrail" target="_blank" rel="noopener">GitHub</a>
-          </div>
-          <p>Like GitHub, but for the process of building, not just the result. It records the prompts, AI responses, file changes, checkpoints, tests and decisions of AI-assisted coding in one timeline, so the work can be inspected and restored.</p>
-          <p class="tags"><span>TypeScript</span><span>Fastify</span><span>Prisma</span><span>PostgreSQL</span></p>
+    <section class="impact wrap" id="impact" aria-labelledby="impact-title">
+      <div class="section-heading">
+        <h2 id="impact-title">Impact in numbers</h2>
+      </div>
+      <div class="impact-grid">
+        <article class="impact-card" id="morabaraba-impact" aria-labelledby="morabaraba-impact-title">
+          <header>
+            <h3 id="morabaraba-impact-title">Morabaraba</h3>
+            <time datetime="2026-11">November 2026</time>
+          </header>
+          <dl class="impact-metrics">
+            <div><dt>Player accounts</dt><dd>7,600+</dd></div>
+            <div><dt>Matches played</dt><dd>255,000+</dd></div>
+            <div><dt>Online matches between people</dt><dd>146,000+</dd></div>
+            <div><dt>Moves played online</dt><dd>6.6M</dd></div>
+            <div><dt>Hours of online play</dt><dd>9,000+</dd></div>
+            <div><dt>Online matches on the busiest day</dt><dd>3,249</dd></div>
+          </dl>
         </article>
-        <article class="project">
-          <div class="project-head">
-            <h3>CrossBuy</h3>
-            <a class="arrow-link" href="https://github.com/Motaung1024/crossbuy" target="_blank" rel="noopener">GitHub</a>
-          </div>
-          <p>A parcel-forwarding platform that helps customers in Lesotho buy from South African retailers at a clear final price, with exchange rates, customs duty, VAT and delivery worked out up front.</p>
-          <p class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span></p>
+        <article class="impact-card education-impact" id="lgcse-impact" aria-labelledby="lgcse-impact-title">
+          <header>
+            <h3 id="lgcse-impact-title">LGCSE Revision</h3>
+            <time datetime="2026-12-11">December 11, 2026</time>
+          </header>
+          <dl class="impact-metrics">
+            <div><dt>Student accounts</dt><dd>236</dd></div>
+            <div><dt>Verified question completions</dt><dd>557</dd></div>
+            <div><dt>Schools listed in learner profiles</dt><dd>73</dd></div>
+          </dl>
         </article>
       </div>
     </section>
 
-    <!-- Stack + principles -->
-    <section class="section split" id="stack">
-      <div>
-        <header class="section-head">
-          <p class="kicker">04 · Tools</p>
-          <h2>Stack</h2>
-        </header>
-        <dl class="stack">
-          <div><dt>Languages</dt><dd>TypeScript, JavaScript, Python, Java, C++, Dart, R, SQL</dd></div>
-          <div><dt>Frameworks</dt><dd>React, Vite, Next.js, Node.js, FastAPI, Django, Spring Boot, Flutter</dd></div>
-          <div><dt>Data &amp; infra</dt><dd>PostgreSQL, Supabase, Prisma, Vercel, Render, Docker, Cloudflare Workers</dd></div>
-          <div><dt>Also</dt><dd>LLM agents, browser automation, self-play training</dd></div>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-inner">
+        <div class="about-intro">
+          <h2 id="about-title">How I work</h2>
+          <p>I study computer science at the University of Oklahoma. I like owning the path from a user’s first click to what happens in the database.</p>
+        </div>
+        <dl class="engineering">
+          <div><dt>Keep the interface responsive</dt><dd>Move work off the main thread and keep useful content available on a slow or intermittent connection.</dd></div>
+          <div><dt>Make writes safe to retry</dt><dd>Use the database to enforce rules such as awarding question credit once, even across devices.</dd></div>
+          <div><dt>Measure what people do</dt><dd>Use production data to see where learners and players spend their time and decide what to improve.</dd></div>
         </dl>
       </div>
-      <div>
-        <header class="section-head">
-          <p class="kicker">05 · Principles</p>
-          <h2>How I work</h2>
-        </header>
-        <ol class="principles">
-          <li><b>Evidence over opinion.</b> I test changes and keep only what measurably works.</li>
-          <li><b>Ship carefully.</b> Real people use what I build, so I check before I release.</li>
-          <li><b>Respect users.</b> Collect only what is needed, and keep it anonymous where possible.</li>
-        </ol>
-      </div>
     </section>
 
-    <!-- Contact -->
-    <section class="section contact" id="contact">
-      <p class="kicker">06 · Contact</p>
-      <h2>Let's build something.</h2>
-      <p class="lede">Happy to talk about games, AI agents, real-time systems, or a project idea.</p>
-      <a class="big-mail" href="mailto:hello@joshuamotaung.dev">hello@joshuamotaung.dev</a>
-      <p class="contact-links">
-        <a href="https://github.com/Motaung1024" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/joshua-motaung-348668278/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://morabaraba.dev" target="_blank" rel="noopener">Morabaraba</a>
-      </p>
+    <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Let’s talk.</h2>
+        <p>I’m happy to talk about software engineering roles and projects.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="button primary" href="mailto:hello@joshuamotaung.dev">Email me <span aria-hidden="true">↗</span></a>
+        <a class="button secondary" href="https://github.com/Motaung1024" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="button secondary" href="https://www.linkedin.com/in/joshua-motaung-348668278/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <span><span class="prompt">$</span> exit 0</span>
-    <span>© <span id="year">2026</span> Joshua Motaung</span>
+  <footer class="site-footer">
+    <div class="wrap footer-inner"><span>© <span id="year">2026</span> Joshua Motaung</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
   </footer>
 
-  <script src="/main.js" defer></script>
+  <dialog class="finder" id="project-finder" aria-labelledby="finder-title">
+    <div class="finder-head">
+      <h2 id="finder-title">Find a project</h2>
+      <form method="dialog"><button class="finder-close" type="submit" aria-label="Close search">×</button></form>
+    </div>
+    <label class="sr-only" for="project-search">Search projects</label>
+    <input id="project-search" type="search" placeholder="Try offline, multiplayer, or AI agents" autocomplete="off">
+    <p class="sr-only" id="result-status" aria-live="polite"></p>
+    <ul class="finder-results" id="finder-results"></ul>
+  </dialog>
 </body>
 </html>
