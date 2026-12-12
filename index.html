@@ -14,6 +14,7 @@
   <link rel="icon" href="./assets/icon.png" type="image/png">
   <link rel="stylesheet" href="./styles.css">
   <script src="./main.js" defer></script>
+  <script src="./hero.mjs" type="module"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -54,8 +55,10 @@
           <a class="button secondary" href="mailto:hello@joshuamotaung.dev">Get in touch <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="hero-image">
-        <img src="./assets/signal.webp" alt="" fetchpriority="high" width="1280" height="1024">
+      <div class="hero-image" id="hero-render">
+        <img class="hero-poster" src="./assets/signal.webp" alt="" fetchpriority="high" width="1280" height="1024">
+        <canvas class="hero-canvas" aria-hidden="true"></canvas>
+        <button class="hero-playback" type="button" aria-label="Pause sculpture animation" hidden></button>
       </div>
     </section>
 
