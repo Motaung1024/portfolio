@@ -26,6 +26,7 @@
       </a>
       <nav aria-label="Main navigation">
         <a href="#work">Work</a>
+        <a href="#impact">Impact</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -44,6 +45,10 @@
         <p class="eyebrow"><span class="presence" aria-hidden="true"></span> Software engineer</p>
         <h1 id="intro-title">I build software <em>people use.</em></h1>
         <p class="hero-description">I’m Joshua Motaung. I build and run web products, from real-time multiplayer games to offline exam prep and AI agents.</p>
+        <div class="hero-metrics" aria-label="Project impact" role="group">
+          <a href="#morabaraba-impact"><strong>255,000+</strong><span>Morabaraba matches</span></a>
+          <a href="#lgcse-impact"><strong>236</strong><span>LGCSE student accounts</span></a>
+        </div>
         <div class="hero-actions">
           <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
           <a class="button secondary" href="mailto:hello@joshuamotaung.dev">Get in touch <span aria-hidden="true">↗</span></a>
@@ -69,7 +74,7 @@
             <p class="category">Multiplayer game</p>
             <h3>Morabaraba</h3>
             <p class="project-summary">A traditional Southern African strategy game with live matchmaking, tournaments, and a computer opponent.</p>
-            <p class="metrics">7,600+ players <span>·</span> 255,000+ matches <small>November 2026</small></p>
+            <p class="metrics">7,600+ players <span>·</span> 48 tournaments <small>November 2026</small></p>
             <details class="project-details">
               <summary>Engineering details</summary>
               <p>I own the game engine, Postgres backend, and production deployments. The computer opponent searches in a Web Worker so it can think without blocking the interface.</p>
@@ -87,10 +92,10 @@
             <p class="category">Education · Offline-first</p>
             <h3>LGCSE Revision</h3>
             <p class="project-summary">Exam prep for secondary school students in Lesotho, with adapted papers, timed mocks, and practice that syncs after reconnecting.</p>
-            <p class="metrics">236 accounts <span>·</span> 557 credited completions <small>December 11, 2026</small></p>
+            <p class="metrics">557 verified completions <span>·</span> 73 schools <small>December 11, 2026</small></p>
             <details class="project-details">
               <summary>Engineering details</summary>
-              <p>A service worker caches questions and diagrams. A local outbox queues offline answers, and the server checks submissions and awards credit once per student and question. Student profiles listed 73 schools on December 11.</p>
+              <p>A service worker caches questions and diagrams. A local outbox queues offline answers, and the server checks submissions and awards credit once per student and question.</p>
             </details>
             <div class="project-links"><a href="https://lgcse.com" target="_blank" rel="noopener">Visit LGCSE Revision <span aria-hidden="true">↗</span></a></div>
           </div>
@@ -126,6 +131,39 @@
           <h3>CrossBuy</h3>
           <p class="project-summary">Parcel forwarding from South African retailers to Lesotho, with exchange rates, duties, and delivery calculated up front.</p>
           <div class="project-links"><a href="https://github.com/Motaung1024/crossbuy" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="impact wrap" id="impact" aria-labelledby="impact-title">
+      <div class="section-heading">
+        <h2 id="impact-title">Impact in numbers</h2>
+      </div>
+      <div class="impact-grid">
+        <article class="impact-card" id="morabaraba-impact" aria-labelledby="morabaraba-impact-title">
+          <header>
+            <h3 id="morabaraba-impact-title">Morabaraba</h3>
+            <time datetime="2026-11">November 2026</time>
+          </header>
+          <dl class="impact-metrics">
+            <div><dt>Player accounts</dt><dd>7,600+</dd></div>
+            <div><dt>Matches played</dt><dd>255,000+</dd></div>
+            <div><dt>Online matches between people</dt><dd>146,000+</dd></div>
+            <div><dt>Moves played online</dt><dd>6.6M</dd></div>
+            <div><dt>Hours of online play</dt><dd>9,000+</dd></div>
+            <div><dt>Online matches on the busiest day</dt><dd>3,249</dd></div>
+          </dl>
+        </article>
+        <article class="impact-card education-impact" id="lgcse-impact" aria-labelledby="lgcse-impact-title">
+          <header>
+            <h3 id="lgcse-impact-title">LGCSE Revision</h3>
+            <time datetime="2026-12-11">December 11, 2026</time>
+          </header>
+          <dl class="impact-metrics">
+            <div><dt>Student accounts</dt><dd>236</dd></div>
+            <div><dt>Verified question completions</dt><dd>557</dd></div>
+            <div><dt>Schools listed in learner profiles</dt><dd>73</dd></div>
+          </dl>
         </article>
       </div>
     </section>

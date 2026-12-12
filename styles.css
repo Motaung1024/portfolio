@@ -104,6 +104,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   cursor: pointer;
 }
 .search-button:hover { border-color: #ad98db; background: #f1eafb; }
+.search-label { white-space: nowrap; }
 .search-button kbd {
   padding: 3px 6px;
   background: #efecf1;
@@ -176,10 +177,16 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 .primary:hover { background: var(--accent); }
 .secondary { background: var(--white); border-color: var(--line); }
 .secondary:hover { background: #eee6fe; border-color: #bba9e5; }
+.hero-metrics { display: flex; gap: clamp(16px, 3vw, 38px); margin-top: 27px; }
+.hero-metrics a { display: grid; align-content: start; gap: 3px; text-decoration: none; }
+.hero-metrics a + a { padding-inline-start: clamp(16px, 3vw, 38px); border-inline-start: 1px solid var(--line); }
+.hero-metrics strong { color: var(--accent); font-size: clamp(1.55rem, 2.9vw, 2.3rem); font-weight: 680; line-height: 1; letter-spacing: -.055em; }
+.hero-metrics span { color: var(--muted); font-size: .79rem; font-weight: 550; line-height: 1.35; }
+.hero-metrics a:hover span { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .hero-image { overflow: hidden; border-radius: clamp(19px, 2.3vw, 30px); background: #170b20; }
 .hero-image img { width: 100%; height: auto; aspect-ratio: 5 / 4; object-fit: cover; }
 
-.work { padding-bottom: clamp(64px, 7vw, 105px); }
+.work { padding-bottom: clamp(46px, 6vw, 80px); }
 .section-heading {
   display: flex;
   align-items: end;
@@ -264,6 +271,26 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 .compact { padding: clamp(19px, 2.1vw, 28px); }
 .compact .project-summary { margin-bottom: 14px; }
 
+.impact { padding-bottom: clamp(64px, 7vw, 105px); }
+.impact-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 18px; }
+.impact-card {
+  min-width: 0;
+  padding: clamp(18px, 2.5vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 21px;
+  background: var(--white);
+}
+.impact-card:target { border-color: var(--accent); box-shadow: 0 0 0 3px #e3d6fa; }
+.education-impact { background: #f0eafa; border-color: #e4d9f2; }
+.impact-card header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; column-gap: 12px; padding-bottom: 14px; }
+.impact-card h3 { font-size: clamp(1.35rem, 2.5vw, 1.9rem); font-weight: 670; line-height: 1.15; letter-spacing: -.045em; }
+.impact-card time { color: var(--muted); font: .73rem/1.55 var(--mono); }
+.impact-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(13px, 2vw, 24px); }
+.education-impact .impact-metrics { grid-template-columns: 1fr; }
+.impact-metrics div { display: flex; flex-direction: column; gap: 4px; min-height: 87px; padding-block: 12px; border-top: 1px solid var(--line); }
+.impact-metrics dt { color: var(--muted); font-size: .86rem; line-height: 1.3; }
+.impact-metrics dd { order: -1; color: var(--accent); font-size: clamp(1.7rem, 3.5vw, 2.65rem); font-weight: 670; line-height: 1; letter-spacing: -.065em; font-variant-numeric: tabular-nums; }
+
 .about { padding-block: clamp(54px, 8vw, 108px); color: #f7efff; background: var(--violet); }
 .about-inner { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); gap: clamp(30px, 8vw, 112px); }
 .about-intro p { max-width: 34ch; margin-top: 20px; color: #d8cbe5; font-size: 1.1rem; }
@@ -339,7 +366,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   .game-board { width: min(57%, 205px); }
 }
 
-@media (max-width: 630px) {
+@media (max-width: 700px) {
   html { scroll-padding-top: 113px; }
   .header-inner { min-height: 0; grid-template-columns: 1fr auto; gap: 0 12px; padding-block: 8px 3px; }
   .brand-mark { width: 36px; height: 36px; font-size: 17px; }
@@ -351,12 +378,13 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   .hero h1 { font-size: clamp(3.1rem, 10.8vw, 4.2rem); }
   .hero-description { margin-top: 19px; }
   .hero-actions { margin-top: 21px; }
+  .hero-metrics { margin-top: 21px; }
   .hero-image img { aspect-ratio: 1.35; }
   .section-heading { margin-bottom: 19px; }
   .section-aside { padding-bottom: 2px; }
   .featured { display: flex; }
   .project-image { height: clamp(182px, 56vw, 224px); min-height: 0; border-radius: 20px 20px 0 0; }
-  .other-grid, .about-inner { grid-template-columns: 1fr; }
+  .other-grid, .impact-grid, .about-inner { grid-template-columns: 1fr; }
   .study-image img { max-width: 155px; }
   .contact { align-items: start; }
 }
