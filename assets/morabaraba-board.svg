@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700">
+  <style>
+    .surface { fill: #efe6d4; }
+    .lines { fill: none; stroke: #4a3b2a; stroke-width: 6; }
+    .dots { fill: #4a3b2a; }
+    .p { stroke: #2c2118; stroke-width: 5; }
+    .p.r { fill: #c0392b; }
+    .p.b { fill: #2980b9; }
+    .mill-ring { fill: none; stroke: #d79b21; stroke-width: 8; }
+  </style>
+          <rect class="surface" width="700" height="700" rx="20" />
+          <g class="lines">
+            <rect x="50" y="50" width="600" height="600" />
+            <rect x="160" y="160" width="380" height="380" />
+            <rect x="260" y="260" width="180" height="180" />
+            <path d="M350 50V650M50 350H650M50 50L160 160M650 50L540 160M650 650L540 540M50 650L160 540" />
+          </g>
+          <g class="dots"><circle cx="50" cy="50" r="9"/><circle cx="350" cy="50" r="9"/><circle cx="650" cy="50" r="9"/><circle cx="650" cy="350" r="9"/><circle cx="650" cy="650" r="9"/><circle cx="350" cy="650" r="9"/><circle cx="50" cy="650" r="9"/><circle cx="50" cy="350" r="9"/><circle cx="160" cy="160" r="9"/><circle cx="350" cy="160" r="9"/><circle cx="540" cy="160" r="9"/><circle cx="540" cy="350" r="9"/><circle cx="540" cy="540" r="9"/><circle cx="350" cy="540" r="9"/><circle cx="160" cy="540" r="9"/><circle cx="160" cy="350" r="9"/><circle cx="260" cy="260" r="9"/><circle cx="350" cy="260" r="9"/><circle cx="440" cy="260" r="9"/><circle cx="440" cy="350" r="9"/><circle cx="440" cy="440" r="9"/><circle cx="350" cy="440" r="9"/><circle cx="260" cy="440" r="9"/><circle cx="260" cy="350" r="9"/><circle cx="350" cy="350" r="9"/></g>
+          <g class="mill"><circle class="mill-ring" cx="50" cy="50" r="44"/><circle class="mill-ring" cx="350" cy="50" r="44"/><circle class="mill-ring" cx="650" cy="50" r="44"/></g>
+          <g class="pieces">
+            <circle class="p r" cx="50" cy="50" r="30"/>
+            <circle class="p b" cx="540" cy="350" r="30"/>
+            <circle class="p r" cx="650" cy="50" r="30"/>
+            <circle class="p b" cx="350" cy="540" r="30"/>
+            <circle class="p r" cx="260" cy="440" r="30"/>
+            <circle class="p b" cx="350" cy="260" r="30"/>
+            <circle class="p r" cx="350" cy="50" r="30"/>
+          </g>
+        </svg>
