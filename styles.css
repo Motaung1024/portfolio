@@ -186,65 +186,84 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 .hero-image {
   position: relative;
   overflow: hidden;
+  aspect-ratio: 5 / 4;
   border-radius: clamp(19px, 2.3vw, 30px);
-  background: radial-gradient(ellipse at 49% 69%, #3b2357 0%, #210f34 46%, #140b20 79%);
+  background: radial-gradient(ellipse at 50% 42%, #503569 0%, #2a193e 48%, #181025 85%);
   isolation: isolate;
+  user-select: none;
 }
 .hero-image::before {
   position: absolute;
-  inset: auto 12% 6% 12%;
-  height: 26%;
-  background: radial-gradient(ellipse at center, rgb(9 3 16 / 80%) 0%, transparent 68%);
+  top: 13%;
+  left: 50%;
+  height: 71%;
+  aspect-ratio: 1;
+  transform: translateX(-50%);
+  border: 1px solid rgb(216 174 255 / 20%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(202 155 249 / 12%), transparent 70%);
   content: "";
 }
-.hero-poster {
-  position: relative;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 5 / 4;
-  object-fit: cover;
-  transition: opacity 380ms ease;
-}
-.hero-canvas {
+.avatar-portrait {
   position: absolute;
-  inset: 0;
-  display: block;
+  bottom: -7%;
+  left: 50%;
+  height: 108%;
+  aspect-ratio: 1;
+  transform-origin: 50% 59%;
+  transform: translateX(-50%) perspective(880px) rotateX(var(--avatar-pitch, 0deg)) rotateY(var(--avatar-yaw, 0deg));
+  pointer-events: none;
+}
+.avatar-portrait img {
   width: 100%;
   height: 100%;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 380ms ease;
 }
-.hero-image[data-rendered] .hero-poster { opacity: 0; }
-.hero-image[data-rendered] .hero-canvas { opacity: 1; }
-.hero-playback {
+.avatar-eye {
   position: absolute;
-  right: 12px;
-  bottom: 12px;
-  display: grid;
-  width: 44px;
-  height: 44px;
-  place-items: center;
-  border: 1px solid rgb(237 218 255 / 45%);
-  border-radius: 11px;
-  background: #221831;
-  color: #fff;
-  cursor: pointer;
+  opacity: 0;
+  overflow: hidden;
+  background: linear-gradient(95deg, #ae9287, #e0c9b9 66%, #d0b3a2);
+  clip-path: polygon(var(--eye-outline));
 }
-.hero-playback:hover { background: #55377c; }
-.hero-playback:focus-visible { outline-color: #e2ceff; }
-.hero-playback::before {
-  width: 10px;
-  height: 13px;
-  border-inline: 3px solid currentColor;
+.avatar-eye::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgb(40 21 31 / 55%), transparent 38%);
   content: "";
 }
-.hero-playback[data-paused]::before {
-  width: 12px;
-  height: 13px;
-  border: 0;
-  background: currentColor;
-  clip-path: polygon(14% 0, 100% 50%, 14% 100%);
+.hero-image[data-tracking] .avatar-eye { opacity: var(--eye-opacity, 0); }
+/* Eye shapes follow the eyelids in the 1254px portrait. */
+.avatar-eye-left {
+  left: 37.7%;
+  top: 33.9%;
+  width: 7.7%;
+  height: 3.6%;
+  --iris-left: 53.6%;
+  --iris-top: 44.4%;
+  --iris-width: 50.5%;
+  --eye-outline: 0.0% 53.3%, 4.1% 35.6%, 14.4% 20.0%, 26.8% 8.9%, 42.3% 2.2%, 52.6% 0.0%, 64.9% 4.4%, 76.3% 13.3%, 85.6% 33.3%, 91.8% 55.6%, 100.0% 80.0%, 87.6% 84.4%, 73.2% 93.3%, 59.8% 97.8%, 43.3% 97.8%, 27.8% 93.3%, 15.5% 82.2%, 7.2% 68.9%;
+}
+.avatar-eye-right {
+  left: 54.5%;
+  top: 33.9%;
+  width: 7.9%;
+  height: 3.5%;
+  --iris-left: 47.5%;
+  --iris-top: 45.5%;
+  --iris-width: 49.5%;
+  --eye-outline: 0.0% 79.5%, 6.1% 54.5%, 13.1% 31.8%, 24.2% 15.9%, 35.4% 4.5%, 47.5% 0.0%, 61.6% 2.3%, 75.8% 11.4%, 88.9% 25.0%, 96.0% 38.6%, 100.0% 54.5%, 94.9% 70.5%, 86.9% 81.8%, 73.7% 90.9%, 59.6% 97.7%, 43.4% 100.0%, 29.3% 95.5%, 16.2% 88.6%;
+}
+.avatar-iris {
+  position: absolute;
+  top: var(--iris-top);
+  left: var(--iris-left);
+  width: var(--iris-width);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translate(calc(-50% + var(--iris-x, 0%)), calc(-50% + var(--iris-y, 0%)));
+  background:
+    radial-gradient(circle at 37% 32%, #fff6e9 0 7%, transparent 12%),
+    radial-gradient(circle at 50% 49%, #190f10 0 42%, #3a221a 47%, #6e4731 64%, #32201a 78%);
 }
 
 .work { padding-bottom: clamp(46px, 6vw, 80px); }
@@ -440,7 +459,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   .hero-description { margin-top: 19px; }
   .hero-actions { margin-top: 21px; }
   .hero-metrics { margin-top: 21px; }
-  .hero-poster { aspect-ratio: 1.35; }
+  .hero-image { aspect-ratio: 1.35; }
   .section-heading { margin-bottom: 19px; }
   .section-aside { padding-bottom: 2px; }
   .featured { display: flex; }
