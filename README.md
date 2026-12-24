@@ -1,5 +1,5 @@
-# joshuamotaung.dev
+# Joshua Motaung’s portfolio
 
-Personal site of Joshua Motaung. Plain HTML, CSS and JavaScript with no build step, deployed on Vercel.
+[Visit joshuamotaung.dev](https://www.joshuamotaung.dev/).
 
-Run locally: `python -m http.server 8765`, then open http://localhost:8765.
+The site uses plain HTML, CSS and JavaScript and is deployed on Vercel.
